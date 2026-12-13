@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Daftar Akun - Sawit Lestari Edu (Langkah 2: OTP)</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,400;8..144,500;8..144,600;8..144,700&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = { darkMode: "class", theme: { extend: { colors: { "primary": "#1A4D2E" }, borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"} } } }
+</script>
+<style>
+    body { font-family: 'Roboto Flex', sans-serif; background-color: #F0F7F1; color: #1F2937; min-height: max(884px, 100dvh); }
+    .bg-morning-leaf { background-color: #F0F7F1; }
+    .border-soft-sage { border-color: #D1E0D5; }
+    .bg-soft-sage { background-color: #D1E0D5; }
+    .text-charcoal { color: #1F2937; }
+    .text-muted-slate { color: #4B5563; }
+    .bg-harvest-gold { background-color: #D4A030; }
+</style>
+</head>
+<body class="bg-morning-leaf min-h-screen flex justify-center">
+<div class="w-full max-w-[393px] min-h-[852px] bg-morning-leaf flex flex-col relative">
+<header class="bg-primary text-white w-full min-h-[56px] px-2 flex items-center justify-between sticky top-0 z-20">
+<button class="min-h-[48px] px-3 flex items-center gap-1 text-white font-semibold text-base rounded-lg" onclick="history.back()" type="button"><span>←</span><span>Kembali</span></button>
+<h1 class="text-xl font-bold text-white tracking-tight absolute left-1/2 -translate-x-1/2">Daftar Akun</h1>
+<div class="w-[96px]"></div>
+</header>
+<main class="flex-1 px-4 pt-5 pb-8 flex flex-col">
+<section class="mb-5">
+<p class="text-base font-semibold text-charcoal mb-2.5">Langkah 2 dari 3: Kode Verifikasi</p>
+<div class="grid grid-cols-3 gap-2"><div class="h-2.5 rounded-full bg-primary"></div><div class="h-2.5 rounded-full bg-primary"></div><div class="h-2.5 rounded-full bg-soft-sage"></div></div>
+</section>
+<section class="bg-white border border-soft-sage rounded-lg p-5 mb-6">
+<h2 class="text-[20px] font-bold text-charcoal leading-snug mb-2">Masukkan Kode SMS</h2>
+<p class="text-[16px] text-muted-slate leading-relaxed mb-6">Kode 4 angka sudah dikirim ke nomor <span class="font-semibold text-charcoal">0812-3456-7890</span>.</p>
+<div class="flex items-center justify-between gap-2 mb-6">
+<input class="w-16 h-16 text-center text-2xl font-bold text-charcoal bg-white border border-soft-sage rounded-xl" maxlength="1" type="text" value="4"/>
+<input class="w-16 h-16 text-center text-2xl font-bold text-charcoal bg-white border border-soft-sage rounded-xl" maxlength="1" type="text" value="8"/>
+<input class="w-16 h-16 text-center text-2xl font-bold text-charcoal bg-white border border-soft-sage rounded-xl" maxlength="1" type="text" value="2"/>
+<input class="w-16 h-16 text-center text-2xl font-bold text-charcoal bg-white border-2 border-primary rounded-xl" maxlength="1" type="text" value=""/>
+</div>
+<div class="flex justify-center"><button class="min-h-[48px] px-4 py-2 text-[16px] font-semibold text-primary underline underline-offset-4" type="button">Kirim ulang kode (45 detik)</button></div>
+</section>
+<button class="w-full min-h-[52px] bg-harvest-gold text-charcoal text-[16px] font-bold rounded-[12px] flex items-center justify-center" type="button">Verifikasi Kode</button>
+</main>
+</div>
+</body></html>

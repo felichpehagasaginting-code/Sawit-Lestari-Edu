@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Kuis Budidaya - Sawit Lestari Edu</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,400;8..144,500;8..144,600;8..144,700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = { darkMode: "class", theme: { extend: { colors: { "primary": "#1A4D2E" }, borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"} } } }
+</script>
+<style>body { font-family: 'Roboto Flex', sans-serif; background-color: #F0F7F1; color: #1F2937; min-height: max(884px, 100dvh); }</style>
+</head>
+<body class="min-h-screen flex justify-center bg-[#F0F7F1]">
+<div class="w-full max-w-[393px] min-h-screen flex flex-col bg-[#F0F7F1]">
+<header class="bg-primary text-white w-full min-h-[56px] px-4 flex items-center justify-between sticky top-0 z-40">
+<button class="min-h-[48px] min-w-[48px] flex items-center gap-1.5 text-white text-base font-medium -ml-2 px-2 rounded-lg" onclick="history.back()" type="button"><span>←</span><span>Kembali</span></button>
+<h1 class="text-xl font-bold leading-snug text-white text-center flex-1 pr-12">Kuis Budidaya</h1>
+</header>
+<main class="flex-1 flex flex-col px-4 pt-5 pb-6 gap-5">
+<section class="flex flex-col gap-2">
+<div class="flex items-center justify-between"><span class="text-base font-semibold text-[#1F2937]">Pertanyaan 1 dari 3</span><span class="text-sm font-medium text-[#4B5563]">33%</span></div>
+<div class="w-full h-3 bg-[#D1E0D5] rounded-full overflow-hidden"><div class="h-full bg-primary rounded-full" style="width: 33.33%;"></div></div>
+</section>
+<section class="bg-white border border-[#D1E0D5] rounded-lg p-5">
+<p class="text-[18px] font-bold leading-[1.45] text-[#1F2937]">Kapan waktu terbaik untuk menabur pupuk kelapa sawit agar nutrisi terserap optimal?</p>
+</section>
+<section class="flex flex-col gap-3.5" id="quiz-options">
+<button class="w-full min-h-[56px] bg-white border border-[#D1E0D5] rounded-[12px] px-4 py-3.5 flex items-center gap-3.5 text-left" type="button"><span class="w-8 h-8 rounded-full bg-[#F0F7F1] border border-[#D1E0D5] font-bold text-base flex items-center justify-center shrink-0">A</span><span class="text-base font-medium">Saat hujan deras turun</span></button>
+<button class="w-full min-h-[56px] bg-[#DCFCE7] border-2 border-primary rounded-[12px] px-4 py-3.5 flex items-center justify-between gap-3 text-left" type="button"><div class="flex items-center gap-3.5"><span class="w-8 h-8 rounded-full bg-primary text-white font-bold text-base flex items-center justify-center shrink-0">B</span><span class="text-base font-semibold">Saat tanah lembap dan tidak hujan deras</span></div><span class="material-symbols-outlined text-primary text-2xl shrink-0">check_circle</span></button>
+<button class="w-full min-h-[56px] bg-white border border-[#D1E0D5] rounded-[12px] px-4 py-3.5 flex items-center gap-3.5 text-left" type="button"><span class="w-8 h-8 rounded-full bg-[#F0F7F1] border border-[#D1E0D5] font-bold text-base flex items-center justify-center shrink-0">C</span><span class="text-base font-medium">Saat kemarau panjang dan tanah retak</span></button>
+</section>
+<div class="mt-auto pt-4"><a class="w-full min-h-[52px] bg-[#D4A030] text-[#1F2937] font-bold text-base rounded-[12px] flex items-center justify-center" href="08b_hasil_kuis.html">Kirim Jawaban</a></div>
+</main>
+</div>
+</body></html>

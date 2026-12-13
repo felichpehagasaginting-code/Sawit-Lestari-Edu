@@ -1,0 +1,6 @@
+participant_id,age,profile,t1_success,t1_time_sec,t1_clicks,t1_errors,t2_success,t2_time_sec,t2_clicks,t2_errors,t3_success,t3_time_sec,t3_clicks,t3_errors,sus_q1,sus_q2,sus_q3,sus_q4,sus_q5,sus_q6,sus_q7,sus_q8,sus_q9,sus_q10,notes
+P1,42,Simulasi petani swadaya (literasi HP dasar),1,26,3,0,1,48,5,0,1,31,4,0,5,1,5,2,4,1,5,1,4,2,"Tooltip Beranda dan tombol Kembali berkotak sangat membantu."
+P2,54,Simulasi petani swadaya (pengguna WhatsApp harian),1,35,3,0,1,64,6,1,1,41,4,0,4,2,4,2,4,2,4,2,4,2,"Teks 18px di Detail Modul jauh lebih nyaman dibaca; tombol Tandai Selesai langsung terlihat."
+P3,38,Simulasi petani muda (sering pakai Android),1,21,2,0,1,40,4,0,1,28,3,0,5,1,5,1,5,1,5,1,5,1,"Sangat cepat dan jelas, tidak ada kebingungan sama sekali."
+P4,58,Simulasi petani senior (literasi HP rendah),1,49,4,1,1,76,7,1,1,52,5,1,4,2,4,3,4,2,4,2,4,3,"Sekarang langsung tahu tombol Kembali dan beda tiap menu berkat label & sublabel besar."
+P5,47,Simulasi anggota kelompok tani (Android dasar),1,30,3,0,1,55,5,0,1,35,4,0,4,2,5,2,4,2,5,2,4,2,"Status jawaban terpilih di Kuis sangat tegas dengan label 'Terpilih'."

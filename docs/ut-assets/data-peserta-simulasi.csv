@@ -1,0 +1,6 @@
+participant_id,age,profile,t1_success,t1_time_sec,t1_clicks,t1_errors,t2_success,t2_time_sec,t2_clicks,t2_errors,t3_success,t3_time_sec,t3_clicks,t3_errors,sus_q1,sus_q2,sus_q3,sus_q4,sus_q5,sus_q6,sus_q7,sus_q8,sus_q9,sus_q10,notes
+P1,42,Simulasi petani swadaya (literasi HP dasar),1,42,4,1,1,78,7,2,1,46,5,1,4,2,4,3,4,2,4,2,4,3,"Sempat ragu antara kartu Jadwal Pemupukan dan banner bawah; tombol Kembali kurang mencolok."
+P2,54,Simulasi petani swadaya (pengguna WhatsApp harian),1,55,5,1,0,124,11,4,1,58,6,1,3,3,3,4,3,3,3,3,3,4,"Stuck >2 menit di Detail Modul karena tidak scroll ke tombol Tandai Selesai; minta huruf materi lebih besar."
+P3,38,Simulasi petani muda (sering pakai Android),1,34,3,0,1,62,6,1,1,39,4,0,4,2,4,2,4,2,4,2,4,2,"Alur cukup jelas namun butuh petunjuk singkat pertama kali di Beranda."
+P4,58,Simulasi petani senior (literasi HP rendah),0,86,8,3,0,132,12,4,0,79,8,3,3,4,3,4,3,3,3,4,2,4,"Kesulitan menemukan tombol Kembali dan bingung membedakan ikon Modul vs Catatan; butuh teks lebih besar."
+P5,47,Simulasi anggota kelompok tani (Android dasar),1,48,4,1,1,84,8,2,1,53,5,1,4,2,4,3,4,2,4,3,3,3,"Berhasil semua tugas tapi sempat klik dua kali pada pilihan kuis karena belum yakin jawaban sudah terpilih."

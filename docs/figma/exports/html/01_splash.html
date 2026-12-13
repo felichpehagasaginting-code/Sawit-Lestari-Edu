@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>Sawit Lestari Edu - Splash Screen</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&amp;family=Roboto+Flex:opsz,wght@8..144,400;8..144,500;8..144,600;8..144,700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#1A4D2E",
+            "background-light": "#f6f8f7",
+            "background-dark": "#141e18",
+          },
+          fontFamily: {
+            "display": ["Public Sans"]
+          },
+          borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+        },
+      },
+    }
+  </script>
+<style>
+    body { font-family: 'Roboto Flex', 'Public Sans', sans-serif; min-height: max(884px, 100dvh); }
+    .harvest-gold-bg { background-color: #D4A030; }
+    .harvest-gold-text { color: #D4A030; }
+    .charcoal-ink-text { color: #1F2937; }
+    .mint-white-text { color: #E6F2E9; }
+    .palm-badge-surface { background-color: rgba(255, 255, 255, 0.12); border: 1px solid rgba(212, 160, 48, 0.35); }
+    .watermark-layer { pointer-events: none; opacity: 0.06; }
+    @keyframes calmProgress {
+      0% { width: 18%; transform: translateX(0%); }
+      50% { width: 55%; transform: translateX(45%); }
+      100% { width: 18%; transform: translateX(450%); }
+    }
+    .loading-bar-fill { animation: calmProgress 2.4s ease-in-out infinite; }
+  </style>
+</head>
+<body class="bg-primary text-white min-h-screen w-full flex items-center justify-center overflow-hidden select-none">
+<main class="relative w-full max-w-[393px] min-h-[852px] h-screen bg-primary flex flex-col justify-between items-center px-6 pt-16 pb-12 overflow-hidden">
+<div aria-hidden="true" class="watermark-layer absolute -top-12 -right-16 text-white"><span class="material-symbols-outlined text-[260px]" style="font-variation-settings: 'FILL' 1;">eco</span></div>
+<div aria-hidden="true" class="watermark-layer absolute -bottom-16 -left-20 text-white rotate-180"><span class="material-symbols-outlined text-[280px]" style="font-variation-settings: 'FILL' 1;">eco</span></div>
+<div class="w-full h-4"></div>
+<section class="relative z-10 flex flex-col items-center text-center max-w-[320px]">
+<div class="palm-badge-surface w-28 h-28 rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined harvest-gold-text text-[64px]" style="font-variation-settings: 'FILL' 1;">eco</span>
+</div>
+<h1 class="text-[24px] font-bold leading-tight tracking-tight text-white mb-3">Sawit Lestari Edu</h1>
+<p class="mint-white-text text-[16px] font-normal leading-relaxed">Panduan Praktis Petani Sawit Berkelanjutan</p>
+</section>
+<footer class="relative z-10 w-full flex flex-col items-center gap-5 pb-4">
+<div class="harvest-gold-bg charcoal-ink-text px-5 py-2 rounded-full text-[14px] font-semibold tracking-wide">Standar RSPO &amp; ISPO</div>
+<div aria-label="Memuat aplikasi" class="w-44 h-1.5 rounded-full bg-white/20 overflow-hidden" role="progressbar">
+<div class="harvest-gold-bg h-full rounded-full loading-bar-fill"></div>
+</div>
+</footer>
+</main>
+</body></html>

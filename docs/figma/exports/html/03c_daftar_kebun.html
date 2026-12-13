@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Daftar Akun - Sawit Lestari Edu (Langkah 3: Data Kebun)</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,400;8..144,500;8..144,600;8..144,700&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = { darkMode: "class", theme: { extend: { colors: { "primary": "#1A4D2E" }, borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"} } } }
+</script>
+<style>
+    body { font-family: 'Roboto Flex', sans-serif; background-color: #F0F7F1; color: #1F2937; font-size: 16px; line-height: 1.5; min-height: max(884px, 100dvh); }
+    .card-surface { background-color: #FFFFFF; border: 1px solid #D1E0D5; }
+    .input-field { border: 1px solid #D1E0D5; color: #1F2937; background-color: #FFFFFF; }
+    .btn-gold { background-color: #D4A030; color: #1F2937; }
+</style>
+</head>
+<body class="min-h-screen flex justify-center" style="background-color:#F0F7F1;">
+<div class="w-full max-w-[393px] min-h-[852px] flex flex-col">
+<header class="bg-primary text-white w-full min-h-[56px] px-2 flex items-center justify-between sticky top-0 z-20">
+<button class="min-h-[48px] px-3 flex items-center gap-1.5 text-white text-base font-semibold rounded-lg" onclick="window.history.back()" type="button"><span>← Kembali</span></button>
+<h1 class="text-xl font-bold text-white tracking-tight text-center">Daftar Akun</h1>
+<div class="w-[104px]"></div>
+</header>
+<main class="flex-1 px-4 pt-5 pb-8 flex flex-col">
+<section class="mb-5">
+<p class="text-base font-semibold text-[#1F2937] mb-2.5">Langkah 3 dari 3: Data Kebun</p>
+<div class="grid grid-cols-3 gap-2"><div class="h-2.5 rounded-full bg-primary"></div><div class="h-2.5 rounded-full bg-primary"></div><div class="h-2.5 rounded-full bg-primary"></div></div>
+</section>
+<form class="flex flex-col gap-6" id="farmDataForm" novalidate="">
+<div class="card-surface rounded-lg p-5">
+<h2 class="text-[20px] font-bold text-[#1F2937] leading-snug">Lengkapi Data Kebun</h2>
+<p class="text-base text-[#4B5563] mt-1.5 leading-relaxed">Data ini membantu menyesuaikan jadwal pupuk kebun Anda.</p>
+<div class="mt-6 flex flex-col gap-5">
+<div><label class="block text-base font-semibold text-[#1F2937] mb-2" for="namaLengkap">Nama Lengkap</label><input class="input-field w-full h-[52px] rounded-xl px-4 text-base" id="namaLengkap" placeholder="Contoh: Bapak Suryadi" required="" type="text"/></div>
+<div><label class="block text-base font-semibold text-[#1F2937] mb-2" for="luasKebun">Luas Kebun (Hektar)</label><div class="relative flex items-center"><input class="input-field w-full h-[52px] rounded-xl pl-4 pr-14 text-base" id="luasKebun" inputmode="decimal" placeholder="Contoh: 2,5" required="" type="text"/><span class="absolute right-4 text-base font-semibold text-[#4B5563]">Ha</span></div></div>
+</div>
+</div>
+<button class="btn-gold w-full h-[52px] rounded-xl font-bold text-base flex items-center justify-center" type="submit">Simpan &amp; Masuk</button>
+</form>
+</main>
+</div>
+</body></html>

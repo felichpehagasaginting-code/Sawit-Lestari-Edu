@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Daftar Akun - Sawit Lestari Edu (Langkah 1: Nomor HP)</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,400;8..144,500;8..144,600;8..144,700&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = { darkMode: "class", theme: { extend: { colors: { "primary": "#1A4D2E" }, borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"} } } }
+</script>
+<style>
+    body { font-family: 'Roboto Flex', sans-serif; background-color: #F0F7F1; color: #1F2937; min-height: max(884px, 100dvh); }
+    .bg-morning-leaf { background-color: #F0F7F1; }
+    .bg-harvest-gold { background-color: #D4A030; }
+    .bg-soft-sage { background-color: #D1E0D5; }
+    .border-soft-sage { border-color: #D1E0D5; }
+    .text-charcoal { color: #1F2937; }
+    .text-muted-slate { color: #4B5563; }
+</style>
+</head>
+<body class="bg-morning-leaf min-h-screen flex justify-center">
+<div class="w-full max-w-[393px] min-h-screen flex flex-col bg-morning-leaf">
+<header class="bg-primary text-white w-full px-4 min-h-[56px] flex items-center justify-between sticky top-0 z-20">
+<button class="min-h-[48px] min-w-[48px] -ml-2 px-2 flex items-center gap-1.5 text-white font-semibold text-base rounded-lg" onclick="history.back()" type="button"><span>←</span><span>Kembali</span></button>
+<h1 class="text-xl font-bold tracking-tight text-white absolute left-1/2 -translate-x-1/2">Daftar Akun</h1>
+<div class="w-[48px]"></div>
+</header>
+<main class="flex-1 px-4 pt-5 pb-8 flex flex-col">
+<section class="mb-6">
+<div class="flex items-center justify-between mb-2"><span class="text-base font-semibold text-charcoal">Langkah 1 dari 3: Nomor HP</span></div>
+<div class="grid grid-cols-3 gap-2"><div class="h-2.5 rounded-full bg-primary"></div><div class="h-2.5 rounded-full bg-soft-sage"></div><div class="h-2.5 rounded-full bg-soft-sage"></div></div>
+</section>
+<section class="bg-white border border-soft-sage rounded-lg p-5 mb-6">
+<h2 class="text-[20px] font-bold text-charcoal leading-snug mb-2">Masuk dengan Nomor HP</h2>
+<p class="text-base text-muted-slate leading-relaxed mb-6">Masukkan nomor HP atau WhatsApp aktif Anda untuk menerima kode verifikasi.</p>
+<form id="phoneForm" novalidate="">
+<label class="block text-base font-semibold text-charcoal mb-2" for="phoneInput">Nomor HP / WhatsApp</label>
+<div class="flex items-center h-[52px] rounded-lg border-2 border-charcoal/40 bg-white overflow-hidden">
+<span class="h-full px-4 flex items-center justify-center bg-morning-leaf border-r border-soft-sage text-base font-bold text-charcoal">+62</span>
+<input class="w-full h-full px-3.5 text-base font-medium text-charcoal border-0 bg-transparent" id="phoneInput" inputmode="numeric" name="phone" placeholder="812 3456 7890" required="" type="tel"/>
+</div>
+</form>
+</section>
+<button class="w-full h-[52px] bg-harvest-gold text-charcoal font-bold text-base rounded-lg flex items-center justify-center" form="phoneForm" type="submit">Kirim Kode SMS</button>
+</main>
+</div>
+</body></html>
